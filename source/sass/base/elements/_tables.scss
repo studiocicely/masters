@@ -1,0 +1,17 @@
+table {
+  //font-size: 1rem;
+  margin: 0 0 1.5em;
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: auto;
+  th {
+    padding: 0.5em 0.3em;
+    border: 1px solid var(--gray-50);
+    //background-color: var(--brown-200);
+  }
+  td {
+    padding: 0.5em 0.3em;
+    border: 1px solid var(--gray-50);
+    //background-color: var(--brown-100);
+  }
+}

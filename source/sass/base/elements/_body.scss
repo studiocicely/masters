@@ -1,0 +1,10 @@
+/* This puppy is important */
+@use "../../abstracts/abstracts";
+/* and now we continue as usual */
+
+body {
+  //background: abstracts.$color__background-body; // Fallback for when there is no custom background color defined.
+  background: var(
+    --color-background-body
+  ); // Fallback for when there is no custom background color defined.
+}

@@ -1,0 +1,89 @@
+/* This puppy is important for using old-school variables */
+@use "../../abstracts/abstracts";
+p {
+    color: #111;
+    font-family: abstracts.$font__et-book;
+    margin-bottom: 0.2em;
+    font-feature-settings: "onum" 1, "liga" 1;
+    word-break: break-word;
+    overflow-wrap: break-word;
+    hyphens: auto;
+}
+span.newthought {
+    font-variant: small-caps;
+    font-size: 1em;
+}
+dfn,
+cite,
+em,
+i {
+    font-style: italic;
+    font-family: var(--font-standard-italic);
+    color: var(--light-blue-300);
+    font-size: 90%;
+}
+
+blockquote {
+    margin: 0 1.5em;
+}
+
+address {
+    margin: 0 0 1.5em;
+}
+
+pre {
+    background: var(--gray-200);
+    font-family: var(--font-pre);
+    line-height: var(--line-height-pre);
+    margin-bottom: 1.6em;
+    max-width: 100%;
+    overflow: auto;
+    padding: 1.6em;
+    white-space: pre-wrap; /* Wraps long lines instead of horizontal scroll */
+    overflow-x: auto; /* Enables scroll only when needed */
+}
+
+code,
+kbd,
+tt,
+var {
+    font-family: var(--font-code);
+}
+
+abbr,
+acronym {
+    border-bottom: 1px dotted var(--color-border-abbr);
+    cursor: help;
+}
+
+mark,
+ins {
+    background: var(--color-background-ins);
+    text-decoration: none;
+}
+
+big {
+    font-size: 125%;
+}
+
+strong {
+    color: var(--brown-800);
+    font-family: var(--font-standard-bold);
+}
+
+.etbook-numerals {
+    font-family: abstracts.$font__et-book;
+    //font-size: 1.125rem;
+    line-height: 1.6;
+
+    color: #2a2a2a;
+
+    // ET Book supports these features:
+    font-feature-settings: "onum" 1,
+        // oldstyle figures
+        "liga" 1,
+        // standard ligatures
+        "dlig" 1,
+        // discretionary ligatures (optional)
+        "frac" 1; // fraction support (if using the ligature variant)
+}

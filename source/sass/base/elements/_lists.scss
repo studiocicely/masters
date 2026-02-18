@@ -1,0 +1,52 @@
+/*-------------------
+# Global List Styles
+--------------------*/
+ol,
+ul {
+  li {
+    position: relative;
+  }
+}
+/*
+# Unordered Lists
+-----------------*/
+ul {
+  list-style: none;
+  //background-color: var(--light-blue-100);
+  margin-bottom: 2rem;
+}
+/*
+  # Ordered Lists
+-----------------*/
+ol {
+  margin-left: 1rem;
+  margin-bottom: 2rem;
+  //background-color: var(--light-blue-100);
+  li {
+    margin-bottom: 0;
+    margin-left: 1rem;
+  }
+}
+/*----------------
+  # Description Lists
+  The <dl> HTML element represents a description list.
+  The element encloses a list of groups of terms
+  (specified using the <dt> element)
+  and descriptions (provided by <dd> elements).
+  Common uses for this element are to implement
+   a glossary or to display metadata (a list of key-value pairs).
+  #cite - mdn web docs
+  -----------------*/
+dl {
+  margin-top: 1em;
+  margin-bottom: 2em;
+}
+dt {
+  text-transform: uppercase;
+  margin-top: 1em;
+}
+dt,
+dd {
+  font-size: 1rem;
+  margin-bottom: 0.3em;
+}

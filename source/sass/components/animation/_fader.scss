@@ -1,0 +1,58 @@
+@-webkit-keyframes fading {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@-moz-keyframes fading {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fading {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.fader {
+  opacity: 0;
+  -webkit-animation: fading ease-in 1s;
+  animation: fading ease-in 1s;
+  -webkit-animation-fill-mode: forwards;
+  animation-fill-mode: forwards;
+  -webkit-animation-duration: 1s;
+  animation-duration: 1s;
+}
+
+.fader.one {
+  position: relative;
+}
+
+.fader.two {
+  -webkit-animation-delay: 1.1s;
+  animation-delay: 1.1s;
+}
+
+.fader.three {
+  -webkit-animation-delay: 1.6s;
+  animation-delay: 1.6s;
+  //-webkit-animation-delay: 2.3s;
+  //animation-delay: 2.3s;
+}
+
+.fader.fast {
+  -webkit-animation-delay: 0.3s;
+  animation-delay: 0.3s;
+  //-webkit-animation-delay: 2.3s;
+  //animation-delay: 2.3s;
+}

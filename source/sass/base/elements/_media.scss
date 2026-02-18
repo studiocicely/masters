@@ -1,0 +1,42 @@
+/* Make sure embeds and iframes fit their containers. */
+embed,
+iframe,
+object {
+  max-width: 100%;
+}
+
+img {
+  height: auto; // Make sure images are scaled correctly.
+  max-width: 100%; // Adhere to container width.
+}
+
+figure {
+  margin: 1em 0; // Extra wide images within figure tags don't overflow the content area.
+}
+
+/* --------------------------
+# Custom
+  Post Thumbnail
+  Available for div or figure
+----------------------------- */
+
+figure.post-thumbnail {
+  margin: 0;
+  display: block;
+  position: relative;
+  //overflow: hidden;
+  & img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+}
+
+img.image {
+  object-fit: cover;
+  display: block;
+  margin-inline: auto;
+  width: 100%;
+  height: 100%;
+}

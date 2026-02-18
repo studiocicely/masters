@@ -1,0 +1,27 @@
+@use "../../abstracts/abstracts";
+
+@use "headings";
+@use "copy";
+
+body,
+button,
+input,
+select,
+optgroup,
+textarea {
+    color: var(--color-text-main);
+    font-family: abstracts.$font__standard;
+    font-size: 1rem;
+    line-height: var(--line-height-body);
+}
+
+.label {
+    position: relative;
+    //background-color: rgb(200, 200, 200);
+
+    &.label--recent {
+        p:first-of-type {
+            display: inline;
+        }
+    }
+}

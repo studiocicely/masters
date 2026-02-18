@@ -1,0 +1,106 @@
+/*!
+Theme Name: masters
+Theme URI: http://underscores.me/
+Author: Mark Muggeridge Studio
+Author URI: https://markmuggeridge.studio/
+Description: custom
+Version: 1.0.0
+Tested up to: 5.4
+Requires PHP: 5.6
+License: GNU General Public License v2 or later
+License URI: LICENSE
+Text Domain: master
+Tags: custom-background, custom-logo, custom-menu, featured-images, threaded-comments, translation-ready
+
+This theme, like WordPress, is licensed under the GPL.
+Use it to make something cool, have fun, and share what you've learned.
+
+master is based on Underscores https://underscores.me/, (C) 2012-2020 Automattic, Inc.
+Underscores is distributed under the terms of the GNU GPL v2 or later.
+
+Normalizing styles have been helped along thanks to the fine work of
+Nicolas Gallagher and Jonathan Neal https://necolas.github.io/normalize.css/
+*/
+
+/*--------------------------------------------------------------
+>>> TABLE OF CONTENTS:
+----------------------------------------------------------------
+# Generic
+	- Normalize
+	- Box sizing
+	- Reset
+# Base
+	- Typography
+	- Elements
+	- Links
+	- Forms
+## Layouts
+# Content
+	- Posts and pages
+# Components
+	- Navigation
+	- Comments
+	- Widgets
+	- Media
+	- Captions
+	- Galleries
+# plugins
+	- Jetpack infinite scroll
+# Utilities
+	- Accessibility
+	- Alignments
+
+--------------------------------------------------------------*/
+
+// Import variables and mixins.
+@use "abstracts/abstracts";
+
+/*--------------------------------------------------------------
+# Generic
+--------------------------------------------------------------*/
+
+/* Normalize
+--------------------------------------------- */
+//@use "generic/normalize";
+
+/* Box sizing
+--------------------------------------------- */
+@use "generic/box-sizing";
+
+/* Reset mumped from 'yummy.com/'
+--------------------------------------------- */
+@use "generic/reset";
+
+/*--------------------------------------------------------------
+# Base
+--------------------------------------------------------------*/
+@use "base/base";
+
+/*--------------------------------------------------------------
+# Content
+--------------------------------------------------------------*/
+@use "content/content";
+/*--------------------------------------------------------------
+# Components
+--------------------------------------------------------------*/
+@use "components/components";
+
+/*--------------------------------------------------------------
+# Plugins
+--------------------------------------------------------------*/
+
+/* Jetpack infinite scroll
+--------------------------------------------- */
+@use "plugins/jetpack/infinite-scroll";
+
+/*--------------------------------------------------------------
+# Utilities
+--------------------------------------------------------------*/
+
+/* Accessibility
+--------------------------------------------- */
+@use "utilities/accessibility";
+
+/* Alignments
+--------------------------------------------- */
+@use "utilities/alignments";

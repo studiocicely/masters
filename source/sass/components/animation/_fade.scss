@@ -1,0 +1,24 @@
+/*---------------------
+# Fade in for JS
+-----------------------*/
+
+.fade-in {
+  // Medium devices (tablets, 768px and up)
+  @media (min-width: 768px) {
+    opacity: 0;
+    //transition: opacity 250ms ease-in;
+    transition: opacity 700ms ease-in;
+  }
+}
+
+.fade-in.appear {
+  // Medium devices (tablets, 768px and up)
+  @media (min-width: 768px) {
+    opacity: 1;
+  }
+}
+
+.fade-in-fast {
+  opacity: 0;
+  transition: opacity 250ms ease-in;
+}

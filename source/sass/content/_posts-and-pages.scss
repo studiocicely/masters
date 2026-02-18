@@ -1,0 +1,54 @@
+.sticky {
+  display: block;
+  //background-color: var(--lime-300);
+  z-index: 1;
+}
+
+.post,
+.page {
+  margin: 0;
+}
+
+.updated:not(.published) {
+  display: none;
+}
+
+.page-content,
+.entry-content,
+.entry-summary {
+  margin: 0;
+}
+
+.page-links {
+  clear: both;
+  margin: 0 0 1.5em;
+}
+
+/* Debug */
+
+.debug-outline {
+  outline: 2px solid red !important;
+}
+.debug-outline-blue {
+  outline: 2px solid blue !important;
+}
+.debug-bg-yellow {
+  background-color: yellow !important;
+}
+.debug-text {
+  color: red !important;
+  font-weight: bold;
+}
+
+/* Modifiers */
+
+.entry {
+  &--page {
+    position: relative;
+    //background-color: var(--blue-gray-400);
+  }
+  &--post {
+    position: relative;
+    //background-color: var(--blue-gray-100);
+  }
+}
